@@ -1,0 +1,16 @@
+{
+  "name": "Compra Coletiva Jacynal",
+  "short_name": "Jacynal",
+  "description": "Plataforma demonstrativa de compras coletivas",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F4F7F5",
+  "theme_color": "#176B46",
+  "icons": [
+    {
+      "src": "/assets/icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png"
+    }
+  ]
+}

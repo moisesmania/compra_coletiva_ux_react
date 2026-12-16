@@ -19,7 +19,12 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro",
+      "name": "Compra Coletiva Jacynal",
+      "shortName": "Jacynal",
+      "themeColor": "#176B46",
+      "backgroundColor": "#F4F7F5"
     },
     "plugins": [
       "expo-router"
